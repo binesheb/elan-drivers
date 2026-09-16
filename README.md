@@ -6,6 +6,8 @@ A modular device-driver framework for ELAN integration.
 
 🚧 Early development
 
+The repository currently contains the project architecture and roadmap only; driver implementations have not been added yet. The first implementation milestone is the Driver Core in Phase 0 below.
+
 The project starts with support for:
 
 - Hikvision IP cameras / NVRs
@@ -138,6 +140,16 @@ elan-drivers/
 6. Make failures observable through structured errors and logs.
 7. Test against real hardware as well as mocks.
 8. Add new manufacturers without breaking existing drivers.
+
+## Development and updates
+
+Until the first implementation milestone is released, development should be performed from the `main` branch and reviewed as small, focused commits. A local checkout can be updated safely with:
+
+```bash
+git pull --ff-only origin main
+```
+
+There is currently no release artifact or automatic updater. Automatic updating will only be considered after the project has a stable, versioned distributable and a tested rollback path.
 
 ## Security
 
